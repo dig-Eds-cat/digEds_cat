@@ -2,7 +2,7 @@ import re
 import requests
 import pandas as pd
 
-ISSUE_NR = 421
+ISSUE_NR = 430
 
 
 def parse_issue_body(body):
